@@ -1,0 +1,36 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} */
+
+/* nav area */
+
+:root {
+  --primary-color: #ff1f3d;
+}
+
+header,
+main {
+  width: 90%;
+  margin: 2rem auto;
+}
+
+.nav-section {
+  display: flex;
+  justify-content: space-between;
+}
+
+.sort-btn {
+  background-color: var(--primary-color);
+  color: #ffff;
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  border: 0px;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+hr {
+  margin-top: 40px;
+}
